@@ -62430,7 +62430,7 @@ views:
           - type: tile
             entity: counter.automation_error_counter
           - type: tile
-            entity: >-
+            entity: >-cuew
               automation.pocitanie_plynomeru_ak_sa_meni_stav_magnetu_z_on_na_off_zapocita_to_do_counter_gas_counter
           - type: tile
             entity: input_number.pracka_counter_zapnutia
